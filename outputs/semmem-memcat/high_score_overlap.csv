@@ -1,0 +1,3 @@
+memcat_score_definition,threshold_quantile,n_scored_pairs,semmem_threshold,memcat_threshold,n_semmem_high,n_memcat_high,n_high_in_both,expected_overlap_under_categorywise_independence
+uncorrected,0.8,830,0.58974359,0.8762101129111436,168,166,34,31.927710843373493
+false_alarm_corrected,0.8,830,0.58974359,0.8176392572944294,168,166,34,31.783132530120486

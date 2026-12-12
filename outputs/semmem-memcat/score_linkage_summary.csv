@@ -1,0 +1,7 @@
+scope,semmem_category,n_manifest_images,n_verified_matches,n_ambiguous,n_unmatched,n_missing_match_row,n_other_unverified_status,n_valid_semmem_ranks_matched,n_valid_semmem_ranks_not_matched,mean_semmem_rank_matched,mean_semmem_rank_not_matched,n_missing_memcat_manifest_row,n_linked_images,n_same_semantic_category,n_matcher_category_disagrees_with_manifest,n_exact_file,n_exact_pixels,n_verified_perceptual,n_scored_pairs_uncorrected,n_scored_pairs_false_alarm_corrected
+overall,,1000,830,0,170,0,0,830,170,0.5189903100421687,0.521387786564706,0,830,830,0,830,0,0,830,830
+category,animal,199,166,0,33,0,0,166,33,0.5121871399578314,0.5167662046969697,0,166,166,0,166,0,0,166,166
+category,food,200,166,0,34,0,0,166,34,0.5130231023192772,0.5263440582941177,0,166,166,0,166,0,0,166,166
+category,landscape,200,166,0,34,0,0,166,34,0.5219365734939759,0.5215099947352941,0,166,166,0,166,0,0,166,166
+category,sports,200,166,0,34,0,0,166,34,0.5188665764036146,0.5197916021764706,0,166,166,0,166,0,0,166,166
+category,vehicle,201,166,0,35,0,0,166,35,0.5289381580361446,0.5223624766857142,0,166,166,0,166,0,0,166,166

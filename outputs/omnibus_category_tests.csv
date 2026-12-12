@@ -1,0 +1,3 @@
+test,statistic,df,residual_df,p_value
+One-way ANOVA,0.8170099463124915,4.0,995.0,0.5143434335224784
+Kruskal-Wallis,0.6572279120424095,4.0,,0.9564969340213049
